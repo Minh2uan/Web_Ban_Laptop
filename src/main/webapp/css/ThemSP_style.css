@@ -1,0 +1,235 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #fff; /* Giữ nền trắng */
+}
+.admin-container {
+    display: flex;
+    height: auto;
+}
+
+.sidebar {
+    background-color: #dceaf5; /* Xanh xám nhạt */
+    border-radius: 8px;
+    padding: 10px;
+}
+.sidebar a {
+    background-color: #4da6ff; /* Xanh dương dịu mắt */
+    color: white;
+}
+.sidebar a:hover {
+    background-color: gray;
+}
+.sidebar h2 {
+    margin-bottom: 20px;
+}
+
+.sidebar-btn {
+	margin-top:38px;
+    display: block;
+    background: black;
+    color: white;
+    padding: 10px;
+    margin-bottom: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.sidebar-btn:hover {
+    background: #2980b9;
+}
+
+
+.main-content {
+    flex: 1;
+    padding: 20px;
+    background: #ecf0f1;
+}
+.header {
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    flex-shrink: 0;
+    height: 70px;
+}
+
+/* Logo */
+.logo-small {
+    height: auto;
+    width: 100px;
+    margin-right: 15px;
+}
+
+/* Tên shop */
+.shop-name {
+    font-size: 38px;
+    font-weight: bold;
+    color: black;
+    margin-right: auto; /* Đẩy sang bên trái */
+}
+
+
+
+/* ADMIN title */
+.admin-title {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 20px 30px 10px 30px;
+    color: #333;
+}
+
+
+
+/* Nút đăng xuất */
+.logout-btn {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    margin-right:40px;
+}
+
+
+.logout-btn:hover {
+    color: red;
+}
+
+/* Nút chức năng */
+.action-buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    margin-bottom: 15px;
+}
+
+.btn {
+    border: 1px solid #4a90e2;
+    background-color: white;
+    color: #4a90e2;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-primary {
+    background-color: #4da6ff;
+    color: white;
+    border: none;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+/* Form styling */
+/* Flexbox layout for the form */
+.form-flex {
+    display: flex;
+    gap: 30px; /* space between two sections */
+    margin-bottom: 20px;
+}
+
+/* Basic Info Section */
+.basic-info {
+    flex: 1; /* takes up the remaining space */
+}
+
+/* Price Info Section */
+.price-info {
+    flex: 0 0 300px; /* fixed width of 300px for the price section */
+}
+
+
+/* Form styling */
+.form-section {
+    margin-bottom: 30px; /* Add space between each section */
+}
+
+/* Compact Form Section with flex layout */
+.form-section.compact .form-group {
+    display: flex;
+    gap: 20px; /* Add gap between fields */
+    margin-bottom: 20px; /* Add space between form groups */
+}
+
+.form-half {
+    width: 45%; /* Set each field to take up half the width */
+    box-sizing: border-box;
+}
+
+.form-half label {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+
+/* Add margin to input fields to create space between them */
+.form-half input,
+.form-half select,
+.form-half textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px; /* Add bottom margin for spacing */
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.form-group .form-half:last-child {
+    margin-left: 20px; /* Add space between the last child elements */
+}
+
+/* Heading Style for Sections */
+.form-section h3 {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* Button Actions */
+.form-actions {
+	margin-left:980px;
+	margin-bottom:50px;
+    display: flex;
+    gap: 10px;
+}
+
+.form-actions .btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    border: none;
+}
+
+.form-actions .btn-primary {
+    background-color: #4da6ff;
+    color: white;
+}
+
+.form-actions .btn {
+    background-color: #4da6ff;
+    color: white;
+}
+
+.form-actions .btn-primary:hover {
+    background: gray;
+}
+.form-actions .btn-cancel:hover {
+    background:red;
+}
+.form-section textarea {
+    width: 1200px; /* Make sure it fills the container */
+    height: 150px; /* Increase the height of the textarea */
+    padding: 10px;
+    margin-bottom: 5px; /* Space below the textarea */
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+    resize: vertical; /* Allow the user to resize the textarea vertically */
+}

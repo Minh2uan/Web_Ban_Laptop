@@ -1,0 +1,189 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #fff; /* Giữ nền trắng */
+}
+.admin-container {
+    display: flex;
+    height: auto;
+}
+
+.sidebar {
+    background-color: #dceaf5; /* Xanh xám nhạt */
+    border-radius: 8px;
+    padding: 10px;
+}
+.sidebar a {
+    background-color: #4da6ff; /* Xanh dương dịu mắt */
+    color: white;
+}
+.sidebar a:hover {
+    background-color: gray;
+}
+.sidebar h2 {
+    margin-bottom: 20px;
+}
+
+.sidebar-btn {
+	margin-top:38px;
+    display: block;
+    background: black;
+    color: white;
+    padding: 10px;
+    margin-bottom: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.sidebar-btn:hover {
+    background: #2980b9;
+}
+
+
+.main-content {
+    flex: 1;
+    padding: 20px;
+    background: #ecf0f1;
+}
+.header {
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    flex-shrink: 0;
+    height: 70px;
+}
+
+/* Logo */
+.logo-small {
+    height: auto;
+    width: 100px;
+    margin-right: 15px;
+}
+
+/* Tên shop */
+.shop-name {
+    font-size: 38px;
+    font-weight: bold;
+    color: black;
+    margin-right: auto; /* Đẩy sang bên trái */
+}
+
+
+
+/* ADMIN title */
+.admin-title {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 20px 30px 10px 30px;
+    color: #333;
+}
+
+
+
+/* Nút đăng xuất */
+.logout-btn {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    margin-right:40px;
+}
+
+
+.logout-btn:hover {
+    color: red;
+}
+
+
+/* Bảng sản phẩm */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th {
+    background-color: #4da6ff;
+    color: white;
+    padding: 10px;
+    text-align: left;
+    font-weight: bold;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+th, td {
+    text-align: center; /* Căn giữa tiêu đề và dữ liệu */
+}
+
+/* Đảm bảo các ô trong bảng vẫn có padding và thẩm mỹ */
+td, th {
+    padding: 10px;
+}
+td:nth-child(8) {
+    word-wrap: break-word;
+    white-space: normal;
+    max-width: 200px; /* Adjust based on your desired width */
+}
+tr:hover {
+    background-color: #f9f9f9;
+}
+
+.product-img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+.icon-btn {
+    cursor: pointer;
+    margin: 0 5px;
+    font-size: 30px;
+}
+
+.icon-delete {
+    color: red;
+}
+
+.icon-edit {
+    color: #4a90e2;
+}
+
+.btn-action {
+    text-decoration: none;   /* bỏ gạch dưới */
+    font-size: 18px;         /* chỉnh size icon */
+    margin: 0 5px;           /* cách đều giữa 2 icon */
+    cursor: pointer;
+    transition: transform 0.2s ease, color 0.2s ease; /* hiệu ứng mượt */
+}
+
+.btn-action.edit-btn {
+    color: #007bff;          /* màu xanh cho nút edit */
+}
+
+.btn-action.delete-btn {
+    color: #dc3545;          /* màu đỏ cho nút xóa */
+}
+
+/* Hover effect */
+.btn-action:hover {
+    transform: scale(1.2);   /* phóng to nhẹ khi hover */
+    opacity: 0.8;            /* làm mờ nhẹ */
+}
+
+.btn-action.edit-btn:hover {
+    color: #0056b3;          /* xanh đậm hơn khi hover */
+}
+
+.btn-action.delete-btn:hover {
+    color: #a71d2a;          /* đỏ đậm hơn khi hover */
+}

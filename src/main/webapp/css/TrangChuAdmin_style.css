@@ -1,0 +1,147 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #fff; /* Giữ nền trắng */
+}
+.admin-container {
+    display: flex;
+    height: 100vh;
+}
+
+.sidebar {
+    background-color: #dceaf5; /* Xanh xám nhạt */
+    border-radius: 8px;
+    padding: 10px;
+}
+.sidebar a {
+    background-color: #4da6ff; /* Xanh dương dịu mắt */
+    color: white;
+}
+.sidebar a:hover {
+    background-color: gray;
+}
+.sidebar h2 {
+    margin-bottom: 20px;
+}
+
+.sidebar-btn {
+	margin-top:40px;
+    display: block;
+    background: black;
+    color: white;
+    padding: 10px;
+    margin-bottom: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.sidebar-btn:hover {
+    background: #2980b9;
+}
+
+
+.main-content {
+    flex: 1;
+    padding: 20px;
+    background: #ecf0f1;
+}
+.header {
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    flex-shrink: 0;
+    height: 70px;
+}
+
+/* Logo */
+.logo-small {
+    height: auto;
+    width: 100px;
+    margin-right: 15px;
+}
+
+/* Tên shop */
+.shop-name {
+    font-size: 38px;
+    font-weight: bold;
+    color: black;
+    margin-right: auto; /* Đẩy sang bên trái */
+}
+
+
+
+/* ADMIN title */
+.admin-title {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 20px 30px 10px 30px;
+    color: #333;
+}
+
+/* Dashboard container */
+.dashboard-container {
+    padding: 0 30px 30px 30px;
+}
+
+.dashboard-container h3 {
+    font-size:25px;
+}
+.stats-container {
+    display: flex;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.stat-box {
+    flex: 1;
+    border-radius: 6px;
+    padding: 15px;
+}
+
+.stat-box h4 {
+    margin: 0;
+    font-size: 16px;
+    color: #333;
+}
+
+.stat-value {
+	height:50px;
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.revenue {
+    background-color: #eaf4ff;
+    border: 1px solid #b5d8ff;
+    color: #007bff;
+}
+
+.orders {
+    background-color: #f4fff4;
+    border: 1px solid #b5e6b5;
+    color: #28a745;
+}
+
+.unit {
+    color: gray;
+    font-weight: normal;
+    font-size: 14px;
+}
+
+/* Nút đăng xuất */
+.logout-btn {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    margin-right:40px;
+}
+
+
+.logout-btn:hover {
+    color: red;
+}

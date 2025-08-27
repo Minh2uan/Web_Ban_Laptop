@@ -1,0 +1,264 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f7f7f7;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    flex-shrink: 0;
+    height: 70px;
+}
+
+/* Logo */
+.logo-small {
+    height: auto;
+    width: 100px;
+    margin-right: 15px;
+}
+
+/* Tên shop */
+.shop-name {
+    font-size: 38px;
+    font-weight: bold;
+    color: black;
+    margin-right: auto; /* Đẩy sang bên trái */
+}
+
+/* Thanh tìm kiếm */
+.search-container {
+    flex: 1; /* Chiếm không gian còn lại */
+    display: flex;
+    align-items: center; /* Căn giữa theo chiều dọc */
+    justify-content: center; /* Căn giữa */
+}
+
+.search-wrapper {
+    position: relative; /* Để định vị biểu tượng kính lúp */
+}
+
+.search-icon {
+    position: absolute; /* Định vị biểu tượng */
+    left: 10px; /* Khoảng cách từ bên trái */
+    top: 50%; /* Căn giữa theo chiều dọc */
+    transform: translateY(-50%); /* Căn giữa chính xác */
+    width: 20px; /* Kích thước của biểu tượng kính lúp */
+    height: 20px; /* Kích thước của biểu tượng kính lúp */
+}
+
+.search-input {
+    width: 400px; /* Chiều rộng của thanh tìm kiếm */
+    padding: 10px 10px 10px 40px; /* Padding thêm bên trái để tạo khoảng cách với biểu tượng */
+    border: 1px solid #ccc;
+    border-radius: 20px; /* Bo góc cho thanh tìm kiếm */
+    font-size: 16px;
+    text-align: center; /* Căn giữa văn bản trong input */
+    background-color: #f7f7f7; /* Màu nền nhẹ hơn */
+}
+
+/* Biểu tượng giỏ hàng và người dùng */
+.nav-icons {
+    display: flex;
+    align-items: center;
+    margin-left: 15px; /* Khoảng cách giữa thanh tìm kiếm và biểu tượng */
+}
+
+.nav-icons a {
+    display: flex; /* Sử dụng flexbox để căn giữa biểu tượng và văn bản */
+    align-items: center; /* Căn giữa theo chiều dọc */
+    margin-left: 20px; /* Khoảng cách giữa các biểu tượng */
+    text-decoration: none;
+    color: gray; /* Màu chữ mặc định */
+}
+
+.nav-icons img {
+    width: 30px; /* Kích thước biểu tượng */
+    height: auto;
+    margin-right: 5px; /* Khoảng cách giữa biểu tượng và văn bản */
+}
+
+/* Thay đổi màu khi hover */
+.nav-icons a:hover {
+    color: black; /* Màu chữ khi hover */
+}
+
+/*Các sản phẩm trong cart*/
+.container {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column; /* Đặt theo chiều dọc */
+    height: auto; /* Chiều cao linh hoạt */
+}
+.cart-header, .cart-item {
+    display: grid;
+    grid-template-columns: 4fr 1fr 1fr 1fr; /* Cột sản phẩm rộng hơn */
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    text-align: center;
+}
+
+.cart-header {
+    font-weight: bold;
+    background-color: #f9f9f9;
+}
+
+.product-cell {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Khoảng cách giữa các phần tử */
+    text-align: left;
+}
+
+
+
+.remove-btn {
+    background: none;
+    border: none;
+    color: red;
+    font-size: 18px;
+    cursor: pointer;
+    padding: 0;
+}
+
+.product-image {
+    width: 100px;
+    height: auto;
+    cursor: pointer;
+}
+
+.product-name {
+	display: inline-block;
+    white-space: nowrap;
+	font-size:20px;
+    font-weight: bold;
+    margin-left:105px;
+}
+.product-name-link {
+	display: flex;
+    align-items: center; /* Căn giữa chữ theo chiều dọc */
+    text-decoration: none; /* Bỏ gạch chân link */
+    color: inherit; /* Giữ màu chữ như bình thường */
+    gap: 25px; /* Khoảng cách giữa ảnh và tên */
+    font-weight: normal;   /* Không in đậm */
+}
+
+.quantity-input {
+    width: 60px;
+    text-align: center;
+    padding: 5px;
+}
+.cart-totals {
+    text-align: right; /* Align text to the right */
+    margin-top: 20px;
+}
+
+.cart-totals .total {
+    font-size: 18px;
+    padding-right:69px;
+}
+
+/* Styling the order button */
+.order-btn {
+    background-color: black; /* Green background */
+    color: white; /* White text */
+    padding: 12px 24px; /* Padding around the button */
+    font-size: 16px;
+    border: none;
+    border-radius: 8px; /* Rounded corners */
+    cursor: pointer;
+    width: 170px; /* Make the button span the full width */
+    text-align: center;
+    margin-top: 20px; /* Space above the button */
+    margin-right:65px;
+}
+
+
+.order-btn:hover {
+    background-color: #007bff; /* Darker green when hovered */
+}
+/* Canh giữa form thông tin khách hàng */
+.customer-info-form {
+    width: 60%;
+    margin: 0 auto;
+    background: #fff;
+    padding: 28px 50px; /* Tăng padding 2 bên */
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    font-family: 'Inter', sans-serif;
+}
+
+.page-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f9f9f9;
+}
+
+.customer-info-form h2 {
+    margin-bottom: 20px;
+    font-size: 1.7rem;
+    color: #333;
+}
+
+.customer-info-form label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    padding-left: 2px; /* Căn trái giống nhau */
+}
+
+.customer-info-form input,
+.customer-info-form select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.customer-info-form input:focus,
+.customer-info-form select:focus {
+    border-color: #007BFF;
+    box-shadow: 0 0 4px rgba(0,123,255,0.3);
+    outline: none;
+}
+
+.total-price {
+    margin-top: 20px;
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #222;
+}
+
+.order-btn {
+    display: block;
+    width: 100%;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 14px;
+    margin-top: 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.order-btn:hover {
+    background-color: #0056b3;
+    transform: translateY(-1px);
+}
+
+
